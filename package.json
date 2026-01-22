@@ -14,6 +14,9 @@
     "censor",
     "words"
   ],
+  "engines": {
+     "node": "*"
+  },
   "author": "Narendarcseb",
   "license": "ISC"
 }
